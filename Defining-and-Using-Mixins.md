@@ -9,10 +9,13 @@ Mixin
 
 Function "serialize" Begin
   var map = ds_map_create(),
-      properties = variable_instance_get_list(self);
-  for (var i = ds_list_size(properties)-1; i >= 0; i--) {
-    var prop = properties[| i];
-    map[? prop] = variable_instance_get(prop);
+      properties = variable_instance_get_names(id);
+	map[? "x"] = x;
+	map[? "y"] = y;
+	map[? "object_index"] = object_get_name(object_index);
+  for (var i = array_length_1d(properties)-1; i >= 0; i--) {
+    var prop = properties[i];
+    map[? prop] = variable_instance_get(id, prop);
   }
   Return map AndOut;
 End
