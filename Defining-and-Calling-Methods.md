@@ -6,7 +6,7 @@ Methods are defined in an object's OOP event, which is User Event 15 by default.
 
 In the OOP event, start with the keyword `Class`, then add methods in the form `Function "methodName" Begin ... End`, then end with the keyword `EndClass`.
 
-Methods can access arguments using `Arg[n]`, similar to the standard `argument[n]` syntax. They can also "return" values using `Return ... AndOut;`, similar to the standard `return` syntax.
+Methods can access arguments using `Arg[n]` (similar to the standard `argument[n]` syntax) and the number of arguments using `Args` (similar to `argument_count`). They can also "return" values using `Return ... AndOut;`, similar to the standard `return` syntax.
 
 ```
 Class
